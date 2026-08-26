@@ -1,0 +1,25 @@
+{
+  "name": "Doyal — Original Hand-made Art",
+  "short_name": "Doyal",
+  "description": "Original hand-made art by Doyal — charcoal, pastel, watercolour, acrylic and Madhubani. Browse originals and start a commission.",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#0c0a0d",
+  "theme_color": "#0c0a0d",
+  "categories": ["art", "shopping", "lifestyle"],
+  "lang": "en",
+  "dir": "ltr",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "View the gallery", "url": "./index.html#work" },
+    { "name": "Start a commission", "url": "./index.html#commission" }
+  ]
+}
