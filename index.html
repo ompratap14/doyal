@@ -8,8 +8,40 @@
 .controls button:hover{background:#fff8}
 .controls span{font:14px system-ui;font-variant-numeric:tabular-nums}
 @media(max-width:760px){.hero figure img{height:clamp(250px,93vw,54vh)}}
-</style></head>
-<body><nav><a class="brand" href="/"><img src="/icons/icon-192.png" alt="">Artistic Doyal</a><a href="/#work">Gallery</a><a href="/#pricing">Prices</a><a href="/blog/">Blog</a><a href="/faq/">FAQs</a><a href="/#commission">Commission ↗</a></nav><main><div class="split hero"><div><small>Independent artist · India</small><h1>Portraits<br><em>by hand.</em></h1><p>Original paintings and custom portraits by Doyal, drawn from your favourite photographs.</p><div class="actions"><a class="btn" href="/#commission">Commission art ↗</a><a href="#work">Gallery ↓</a></div><p class="shipping">From ₹2,500 &nbsp; · &nbsp; Ships across India</p></div><figure><a href="/art/the-elder/"><img  src="/the-elder.jpg" alt="The Elder — An old man in a turban — every wrinkle and every fold of cloth built up patiently in charcoal. A study in age, weather and dignity."><figcaption>The Elder &nbsp; / &nbsp; Charcoal on paper ↗</figcaption></a><div hidden class="controls"><button aria-label="Previous artwork">←</button><span></span><button>Pause</button><button aria-label="Next artwork">→</button></div></figure></div>
+.hero h1{width:fit-content;position:relative;padding-bottom:.38em}
+.signature{width:100%;display:block;position:absolute;bottom:0;left:0;overflow:visible;pointer-events:none}
+.brush{transform:translate(345px,16px);filter:drop-shadow(1px 3px 2px #221a452b)}
+.hero figure a{overflow:hidden;border-radius:22px 22px 0 0}
+.hero figure img.ghost{z-index:1}
+.hero{background:radial-gradient(ellipse at 90% 46%,#ffecd685,transparent 40%),radial-gradient(ellipse at 64% 72%,#bcf4ef70,transparent 42%)}
+@media(prefers-reduced-motion:no-preference){
+.pigment{animation:layInk 1.32s .18s linear both}
+.brush{animation:draw 1.32s .18s linear both}
+.drops{animation:splash .36s 1.42s both;transform-origin:346px 15px}
+@keyframes layInk{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 13% 0 0)}}
+@keyframes draw{from{transform:translate(0,28px)}35%{transform:translate(121px,13px)}70%{transform:translate(242px,10px)}to{transform:translate(345px,16px)}}
+@keyframes splash{from{transform:scale(0);opacity:0}to{transform:scale(1);opacity:1}}
+}</style></head>
+<body><nav><a class="brand" href="/"><img src="/icons/icon-192.png" alt="">Artistic Doyal</a><a href="/#work">Gallery</a><a href="/#pricing">Prices</a><a href="/blog/">Blog</a><a href="/faq/">FAQs</a><a href="/#commission">Commission ↗</a></nav><main><div class="split hero"><div><small>Independent artist · India</small><h1>Portraits<br><em>by hand.</em><svg class="signature" viewBox="0 0 400 38" aria-hidden="true">
+<defs>
+<linearGradient id="inks"><stop stop-color="#0fb9ac"/><stop offset=".32" stop-color="#0087bd"/><stop offset=".58" stop-color="#823ea5"/><stop offset=".8" stop-color="#ef3973"/><stop offset="1" stop-color="#ff9623"/></linearGradient>
+<linearGradient id="metal" x2="0" y2="1"><stop stop-color="#626279"/><stop offset=".35" stop-color="white"/><stop offset=".65" stop-color="#a0adbc"/><stop offset="1" stop-color="#444054"/></linearGradient>
+<linearGradient id="wood" x2="0" y2="1"><stop stop-color="#622549"/><stop offset=".3" stop-color="#ffc36d"/><stop offset=".65" stop-color="#ef7429"/><stop offset="1" stop-color="#a43b36"/></linearGradient>
+</defs>
+<g class="pigment" fill="url(#inks)">
+<path d="M4 23Q125 -2 327 12L309 13L349 17Q165 9 8 34L17 30L1 32L11 27Z"/>
+<path d="M8 20Q168 -7 332 12Q150 -3 8 22M18 36Q177 9 341 19Q164 13 18 37" opacity=".75"/>
+<path d="M5 27Q143 4 309 13M49 28Q125 13 258 14M2 24L83 13" fill="none" stroke="#fff" stroke-width="1" opacity=".63"/>
+<path d="M0 18Q90 2 214 6Q73 6 0 19M70 32Q250 8 344 21Q225 11 70 33"/>
+</g>
+<g class="brush"><g transform="rotate(-49)">
+<path fill="url(#wood)" d="M49 -7Q102 -6 144 -2Q151 0 144 2Q90 7 49 7Z"/>
+<path fill="#221a45" d="M0 0Q12 1 18 -6Q25 -11 36 -6V6Q16 12 0 0"/>
+<path fill="#ff9024" d="M0 0Q12 2 19 -7L16 -2L23 -5L18 1L24 2Q15 9 0 0"/>
+<path fill="url(#metal)" d="M31 -6L60 -8V8L31 6Z"/><path stroke="#474160" d="M34 -6V6M54 -7V7M57 -7V7"/>
+<path stroke="#fff" opacity=".75" d="M65 -4L123 -2"/>
+</g></g>
+<g class="drops" fill="#fc8228"><circle cx="355" cy="24" r="3"/><circle cx="366" cy="13" r="1.8"/><circle cx="370" cy="28" r="1.3"/><circle cx="342" cy="29" r="1.8" fill="#ec4674"/></g></svg></h1><p>Original paintings and custom portraits by Doyal, drawn from your favourite photographs.</p><div class="actions"><a class="btn" href="/#commission">Commission art ↗</a><a href="#work">Gallery ↓</a></div><p class="shipping">From ₹2,500 &nbsp; · &nbsp; Ships across India</p></div><figure><a href="/art/the-elder/"><img  src="/the-elder.jpg" alt="The Elder — An old man in a turban — every wrinkle and every fold of cloth built up patiently in charcoal. A study in age, weather and dignity."><figcaption>The Elder &nbsp; / &nbsp; Charcoal on paper ↗</figcaption></a><div hidden class="controls"><button aria-label="Previous artwork">←</button><span></span><button>Pause</button><button aria-label="Next artwork">→</button></div></figure></div>
 <section id="work"><small>01 &nbsp; / &nbsp; The gallery</small><h2>Selected works</h2><div class="grid"><a href="/art/govinda/"><img loading="lazy" src="/govinda.jpg" alt="Govinda — Krishna resting his cheek against a young calf, crowned in flowers and painted in warm, devotional colour."><h3>Govinda ↗</h3>Acrylic on canvas · ₹6,500</a><a href="/art/faraway/"><img loading="lazy" src="/faraway.jpg" alt="Faraway — A pensive sideward glance caught in charcoal — hair, cheekbone and shadow framing a distant, thoughtful look."><h3>Faraway ↗</h3>Charcoal on paper · ₹4,200</a><a href="/art/evening-at-the-ghat/"><img loading="lazy" src="/evening-at-the-ghat.jpg" alt="Evening at the Ghat — A boatman crosses still water while the sky burns orange — loose, wet-in-wet watercolour capturing a riverside dusk."><h3>Evening at the Ghat ↗</h3>Watercolour on paper · ₹2,400</a><a href="/art/nightwatch/"><img loading="lazy" src="/nightwatch.jpg" alt="Nightwatch — A rat snake caught mid-turn, built up scale by scale in charcoal until the head lifts out of pure black."><h3>Nightwatch ↗</h3>Charcoal on paper · ₹3,200</a><a href="/art/portrait-of-a-young-man/"><img loading="lazy" src="/portrait-of-a-young-man.jpg" alt="Portrait of a Young Man — A frank, level stare built up in layered soft pastel, with warm skin emerging from a near-black ground."><h3>Portrait of a Young Man ↗</h3>Soft pastel on paper · ₹4,800</a><a href="/art/carnival/"><img loading="lazy" src="/carnival.jpg" alt="Carnival — Calavera face paint over a calm, level gaze — graphite pushed to its darkest register for a portrait that stares back."><h3>Carnival ↗</h3>Graphite on paper · ₹3,800</a><a href="/art/stillness/"><img loading="lazy" src="/stillness.jpg" alt="Stillness — A young man's quiet, frank portrait, modelled softly out of a warm dark ground with delicate charcoal shading."><h3>Stillness ↗</h3>Charcoal on paper · ₹4,200</a><a href="/art/the-elder/"><img loading="lazy" src="/the-elder.jpg" alt="The Elder — An old man in a turban — every wrinkle and every fold of cloth built up patiently in charcoal. A study in age, weather and dignity."><h3>The Elder ↗</h3>Charcoal on paper · ₹4,500</a><a href="/art/study-in-shadow/"><img loading="lazy" src="/study-in-shadow.jpg" alt="Study in Shadow — A single light finds the face and the rest dissolves into darkness — soft pastel layered on toned paper."><h3>Study in Shadow ↗</h3>Soft pastel on paper · ₹4,500</a></div></section>
 <section class="split"><div id="pricing"><small>02 &nbsp; / &nbsp; Starting prices</small><h2>Made from your <em>photograph</em></h2><div class="row">Pencil & charcoal · ₹2,500</div><div class="row">Soft pastel · ₹4,000</div><div class="row">Watercolour · ₹2,200</div><div class="row">Acrylic on canvas · ₹5,000</div><div class="row">Madhubani & folk art · ₹3,500</div><p>Send your idea and a reference photo for a quote. Size, detail and framing affect the price. A 40% advance confirms your commission. Review the final photos and pay the balance before dispatch. Courier charges are extra.</p><a href="/blog/portrait-prices-india/"><u>See a sample cost breakdown ↗</u></a></div>
 <form id="commission" action="https://wa.me/919810794079" onsubmit="event.preventDefault();location.href=this.action+'?text='+encodeURIComponent('Hi Doyal! Please quote for my commission. '+Array.from(new FormData(this),x=>x.join(' — ')).join(' / '))"><h3>Tell Doyal about your idea</h3><label>Medium<select name="Medium"><option>Pencil & charcoal</option><option>Soft pastel</option><option>Watercolour</option><option>Acrylic on canvas</option><option>Madhubani & folk art</option><option>Other</option></select></label><label>Subject and size<textarea required name="Brief" placeholder="A4 portrait of my parents"></textarea></label><label>Budget and delivery date<input name="Details" placeholder="₹5,000 by 15 March"></label><button>Continue on WhatsApp ↗</button><br>Attach your photo in WhatsApp before sending.</form></section>
@@ -37,8 +69,9 @@ async function show(step){
  if(!motion.matches){
  const ghost=old.cloneNode();
  ghost.alt='';ghost.className='ghost';link.prepend(ghost);
- ghost.animate([{opacity:1},{opacity:0}],{duration:800,fill:'forwards'}).onfinish=()=>ghost.remove();
- next.animate([{opacity:0},{opacity:1}],{duration:800});
+ const edge=Array.from({length:81},(_,i)=>Math.sin(i*.19)*3+Math.sin(i*14.2)*2+Math.cos(i*5.6)*1.6);
+ const wipe=x=>'polygon(100% 0,100% 100%,'+edge.map((d,i)=>(x+d+i*.14)+'% '+(100-i*1.25)+'%').join(',')+')';
+ ghost.animate([{clipPath:wipe(-20)},{clipPath:wipe(109)}],{duration:1100,easing:'cubic-bezier(.5,.02,.22,1)',fill:'forwards'}).onfinish=()=>ghost.remove();
  }
  index=n;schedule();
 }
