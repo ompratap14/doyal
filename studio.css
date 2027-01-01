@@ -84,3 +84,27 @@ main a.row,details{margin:12px 0;padding:18px 24px}
 .blog article h2{color:#772466}.blog article h2:nth-of-type(even){color:#00677a}
 footer{border:0;background:linear-gradient(100deg,#e1faf7,#f7e8ff,#ffe8d1);padding:26px;border-radius:22px;margin-bottom:24px}
 @media(max-width:760px){.story{grid-template-columns:1fr;gap:32px}.photo{max-width:340px;margin:12px auto}.grid a{padding:8px 8px 16px;border-radius:16px}main a.row,details{padding:14px}.blog article,.faq article,.art main>.split{padding:18px}.blog h1,.faq h1,.art h1{font-size:clamp(32px,9vw,44px)}nav{gap:9px 6px;font-size:12px}nav a:last-child{padding:6px}.row h3{font-size:18px}.row img{width:48px;height:62px}.story h1{font-size:42px}.story h2{font-size:34px}#commission{margin:0;width:100%}}
+
+/* Full-bleed watercolour washes */
+html{background:#ffebcf;isolation:isolate}
+body{background:transparent;--line:#422c672e}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:
+radial-gradient(ellipse 75% 85% at 0 0,#72e1d8 0%,#a8eeeac9 38%,transparent 82%),
+radial-gradient(ellipse 70% 80% at 100% 0,#ffb458 0%,#ffd892bf 42%,transparent 85%),
+radial-gradient(ellipse 75% 85% at 105% 100%,#f78ebc,#ffc4dbbc 50%,transparent 85%),
+radial-gradient(ellipse 73% 75% at 0 105%,#b59afc,#ded0ff 50%,transparent 90%),#fff0dd}
+body.blog:after{transform:scaleX(-1)}
+body.art:after,body.faq:after{transform:scaleY(-1)}
+body.about:after{transform:scale(-1)}
+body .hero{background:none}
+nav a:last-child{background:#ffffffa8;border-color:#20738066}
+small,.hero .shipping,p,.grid a{color:#383454}
+.hero small{color:#114962}
+.hero em{background-image:linear-gradient(110deg,#005d71,#005d89 44%,#7a2277)}
+body .hero figure img{background:linear-gradient(130deg,#acf0ed,#f3e6ff 50%,#ffc8df)}
+body .hero figure{box-shadow:0 20px 48px #632c731f}
+.grid a,details,main a.row,.story,.vision,article,form,footer{box-shadow:0 8px 26px #5527620c}
+body.blog article{background:linear-gradient(155deg,#ffe3b7,#fff5e9 30%,#f6edff 68%,#dedaff)}
+body.faq article{background:linear-gradient(140deg,#ddd0ff,#ffdfed)}
+body.art main>.split{background:linear-gradient(125deg,#e4f9ffda,#eee2ffed)}
+@media print{body:after{display:none}html{background:white}}
