@@ -33,3 +33,26 @@ form{background:#1c201b;border-radius:24px}input,textarea,select{color:white;bac
 article{line-height:1.8}article h2,summary,.row h3{letter-spacing:-.03em}article a:not(.btn){color:var(--lime)}
 @media(max-width:900px){body .hero figcaption{padding:16px 12px 0;justify-content:center;text-align:center;min-height:44px}.hero .controls{position:static;padding:4px 0 10px}nav{gap:15px}}
 @media(max-width:760px){nav{padding:14px 0;justify-content:space-between;gap:12px 6px;font-size:13px}.brand{font-size:22px}nav a:last-child{padding:6px 10px}.hero{grid-template-columns:1fr;padding:25px 0 38px;gap:24px}.hero h1{font-size:clamp(56px,15vw,86px);margin:14px 0}.hero p{font-size:16px;margin:10px 0}.actions{margin-top:14px;gap:18px}.hero .btn{padding:13px 17px;margin:0;font-size:14px}body .hero figure img{height:clamp(280px,98vw,490px);padding:15px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 12px}.grid img{aspect-ratio:4/5;object-fit:cover}.grid h3{font-size:19px}.grid a{font-size:12px}section{padding:42px 0}.row h3{font-size:20px}footer{font-size:14px}}
+
+/* Artistic Doyal • light studio */
+:root{color-scheme:light;--ink:#221a45;--teal:#00778e;--orange:#ff8829;--purple:#843885;--line:#dfdfeb;--lime:var(--teal);--white:var(--ink);--paint:linear-gradient(100deg,#10aca7,#0087b6 36%,#843885 63%,#ef4771 80%,#ff9322)}
+body{background:#fff;color:var(--ink)}
+body:before{content:"";display:block;width:100%;height:4px;background:var(--paint);border-radius:0 0 8px 8px}
+.brand img{width:46px;margin-right:9px}
+nav a:last-child{color:var(--teal);border-color:#9bd5d9;background:#f0fbfb}
+nav a:last-child:hover{color:white;background:var(--teal)}
+.hero small:before{background:var(--orange)}
+.hero em{color:var(--teal);background:linear-gradient(105deg,#007c8d,#007da8 46%,#813989 94%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+p,.hero .shipping,.grid a{color:#524e69}
+.btn,form button{background:var(--teal);color:white;box-shadow:0 5px 16px #00778e20}
+.btn:hover,form button:hover{background:var(--ink);color:white}
+body .hero figure{background:linear-gradient(white,white) padding-box,var(--paint) border-box;border:2px solid transparent;box-shadow:0 16px 44px #221a4510}
+body .hero figure img{background:linear-gradient(125deg,#e1f7f6,#f7faff 48%,#f4edfa);border-radius:22px 22px 0 0}
+.hero .controls button:hover{background:#dbf5f5;color:var(--ink)}
+.grid img{background:#f5f6fa}.grid h3{color:var(--ink)}
+form{background:linear-gradient(135deg,#eafafa,#f6f2fb)}
+input,textarea,select{color:var(--ink);background:white;border-color:#c4c8dc}
+.row span,summary:hover{color:var(--purple)}
+:focus-visible{outline:3px solid var(--purple);outline-offset:3px}
+::selection{background:#ffdfb9;color:var(--ink)}
+@media(forced-colors:active){.hero em{-webkit-text-fill-color:currentColor}}
